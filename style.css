@@ -1,0 +1,104 @@
+body {
+  display: flex;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+}
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  padding-top: 1em;
+  padding-bottom: 0.1em;
+}
+
+h2 {
+  text-align: center;
+}
+
+h3 {
+  text-align: center;
+}
+
+#forecastResult {
+  display: flex;
+  justify-content: center;
+  padding-top: 2em;
+  font-size: 20px;
+}
+
+.calendar-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+}
+
+#calendar div {
+  padding: 10px;
+  text-align: center;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#calendar div:hover {
+  background: #eaeaea;
+}
+
+#calendar .disabled {
+  color: #bbb;
+  cursor: not-allowed;
+}
+
+#calendar .selected {
+  background: #bbb;
+  color: white;
+}
+
+.times {
+  border: 5px;
+}
+
+#timeSlots li:hover {
+  cursor: pointer;
+}
+
+#timeSlots .disabled {
+  color: #bbb;
+  cursor: not-allowed;
+}
+
+#timeSlots .selected {
+  background: #bbb;
+  color: white;
+}
+
+.times ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 10px;
+}
+
+.times li {
+  font-size: 14px;
+  padding: 8px 12px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.times li:hover {
+  background: #bbb;
+  color: white;
+}
